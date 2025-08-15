@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Assets-Shared
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-Assets-Shared
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 28e6a3b3629efd3429a1954b408ead8a
+  m_SerializeEntries:
+  - m_GUID: 78e4a699359e0c845896ee36492e19ca
+    m_Address: Assets/Localizations/String Tables/DialogScenePertama Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d168324066fa3bc4c9775979a50f6ac3
+    m_Address: Assets/Localizations/MainMenu Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e1ea6bd4417c85248b97f9c728234404
+    m_Address: Assets/Localizations/String Tables/Ending Tanya Pak Joko Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: c74a0ba74db7bdc46908d06b07e3d7d1, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 0aa0dd3c13706bd4295f84f159f9e7d4, type: 2}
+    - {fileID: 11400000, guid: 5ea88c92e6001a24a8f510fb12b58fc5, type: 2}

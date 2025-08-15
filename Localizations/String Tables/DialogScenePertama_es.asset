@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: DialogScenePertama_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: 78e4a699359e0c845896ee36492e19ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10376798208
+    m_Localized: 'Yo : Buenas noches, Mbak Pecel'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35026722816
+    m_Localized: "Mbak Pecel : Buenas noches tambi\xE9n, \xBFqu\xE9 pasa?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41334956032
+    m_Localized: "Yo : Ohh, hmmm. Est\xE1 bien, s\xF3lo quiero preguntar, \xBFest\xE1
+      bien el vecino del final del callej\xF3n?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66270093312
+    m_Localized: "Mbak Pecel : S\xED, est\xE1 bien, es residente desde hace mucho
+      tiempo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73148751872
+    m_Localized: "Yo : Ohh, es as\xED. Yo : Mbak Pecel : No importa hijo, t\xF3matelo
+      con calma. Es una persona muy buena para conocerla."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 845542416384
+    m_Localized: "Mbak Pecel : No importa hijo, t\xF3matelo con calma. Es una persona
+      muy buena para conocer aqu\xED"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 986366173184
+    m_Localized: "Yo : Ohh entonces si, Bien. Gracias por la informaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 978313384386560
+    m_Localized: "di\xE1logo interacci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 978348574597120
+    m_Localized: "interacci\xF3n preferida"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 983491776962560
+    m_Localized: "\xBFCu\xE1l prefiere?"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
